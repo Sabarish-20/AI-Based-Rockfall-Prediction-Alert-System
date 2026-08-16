@@ -1,0 +1,362 @@
+{
+  "muster_point": {
+    "name": "Muster Point Alpha",
+    "x": 15,
+    "y": 85,
+    "direction": "north-west, away from the pit rim"
+  },
+  "benches": [
+    {
+      "code": "B-01",
+      "name": "Bench 01 \u2014 North Wall",
+      "polygon": [
+        [
+          5,
+          5
+        ],
+        [
+          30,
+          5
+        ],
+        [
+          28,
+          22
+        ],
+        [
+          5,
+          20
+        ]
+      ],
+      "runout_polygon": [],
+      "sensor_nodes": [
+        {
+          "code": "N-101",
+          "kind": "tilt",
+          "x": 12,
+          "y": 12,
+          "health": "online"
+        }
+      ]
+    },
+    {
+      "code": "B-02",
+      "name": "Bench 02 \u2014 North-East Wall",
+      "polygon": [
+        [
+          32,
+          5
+        ],
+        [
+          58,
+          5
+        ],
+        [
+          55,
+          22
+        ],
+        [
+          30,
+          22
+        ]
+      ],
+      "runout_polygon": [],
+      "sensor_nodes": [
+        {
+          "code": "N-201",
+          "kind": "tilt",
+          "x": 42,
+          "y": 12,
+          "health": "online"
+        }
+      ]
+    },
+    {
+      "code": "B-03",
+      "name": "Bench 03 \u2014 East Wall",
+      "polygon": [
+        [
+          60,
+          8
+        ],
+        [
+          85,
+          10
+        ],
+        [
+          82,
+          30
+        ],
+        [
+          58,
+          28
+        ]
+      ],
+      "runout_polygon": [],
+      "sensor_nodes": [
+        {
+          "code": "N-301",
+          "kind": "geophone",
+          "x": 70,
+          "y": 18,
+          "health": "online"
+        }
+      ]
+    },
+    {
+      "code": "B-04",
+      "name": "Bench 04 \u2014 South-East Wall",
+      "polygon": [
+        [
+          55,
+          32
+        ],
+        [
+          82,
+          34
+        ],
+        [
+          80,
+          55
+        ],
+        [
+          52,
+          52
+        ]
+      ],
+      "runout_polygon": [
+        [
+          50,
+          50
+        ],
+        [
+          83,
+          53
+        ],
+        [
+          88,
+          72
+        ],
+        [
+          46,
+          70
+        ]
+      ],
+      "sensor_nodes": [
+        {
+          "code": "N-401",
+          "kind": "tilt",
+          "x": 60,
+          "y": 38,
+          "health": "online"
+        },
+        {
+          "code": "N-402",
+          "kind": "piezometer",
+          "x": 68,
+          "y": 42,
+          "health": "online"
+        },
+        {
+          "code": "N-403",
+          "kind": "geophone",
+          "x": 75,
+          "y": 46,
+          "health": "degraded"
+        },
+        {
+          "code": "N-404",
+          "kind": "rain_gauge",
+          "x": 63,
+          "y": 48,
+          "health": "online"
+        }
+      ]
+    },
+    {
+      "code": "B-05",
+      "name": "Bench 05 \u2014 South Wall",
+      "polygon": [
+        [
+          22,
+          55
+        ],
+        [
+          50,
+          52
+        ],
+        [
+          48,
+          74
+        ],
+        [
+          20,
+          76
+        ]
+      ],
+      "runout_polygon": [],
+      "sensor_nodes": [
+        {
+          "code": "N-501",
+          "kind": "tilt",
+          "x": 32,
+          "y": 62,
+          "health": "online"
+        }
+      ]
+    },
+    {
+      "code": "B-06",
+      "name": "Bench 06 \u2014 West Wall",
+      "polygon": [
+        [
+          3,
+          25
+        ],
+        [
+          26,
+          24
+        ],
+        [
+          24,
+          68
+        ],
+        [
+          3,
+          66
+        ]
+      ],
+      "runout_polygon": [],
+      "sensor_nodes": [
+        {
+          "code": "N-601",
+          "kind": "tilt",
+          "x": 14,
+          "y": 45,
+          "health": "offline"
+        }
+      ]
+    }
+  ],
+  "crew": [
+    {
+      "name": "Rakesh K.",
+      "kind": "person",
+      "role_label": "Excavator Operator, Crew B",
+      "home_bench_code": "B-04",
+      "id": 1,
+      "home_bench_id": 4
+    },
+    {
+      "name": "Manoj T.",
+      "kind": "person",
+      "role_label": "Haul Truck Driver",
+      "home_bench_code": "B-04",
+      "id": 2,
+      "home_bench_id": 4
+    },
+    {
+      "name": "Suresh P.",
+      "kind": "person",
+      "role_label": "Driller",
+      "home_bench_code": "B-04",
+      "id": 3,
+      "home_bench_id": 4
+    },
+    {
+      "name": "Anita R.",
+      "kind": "person",
+      "role_label": "Blast Crew",
+      "home_bench_code": "B-04",
+      "id": 4,
+      "home_bench_id": 4
+    },
+    {
+      "name": "Vikram S.",
+      "kind": "person",
+      "role_label": "Loader Operator",
+      "home_bench_code": "B-03",
+      "id": 5,
+      "home_bench_id": 3
+    },
+    {
+      "name": "Farhan A.",
+      "kind": "person",
+      "role_label": "Surveyor",
+      "home_bench_code": "B-03",
+      "id": 6,
+      "home_bench_id": 3
+    },
+    {
+      "name": "Deepak N.",
+      "kind": "person",
+      "role_label": "Haul Truck Driver",
+      "home_bench_code": "B-02",
+      "id": 7,
+      "home_bench_id": 2
+    },
+    {
+      "name": "Priya M.",
+      "kind": "person",
+      "role_label": "Geotechnical Tech",
+      "home_bench_code": "B-05",
+      "id": 8,
+      "home_bench_id": 5
+    },
+    {
+      "name": "Karan V.",
+      "kind": "person",
+      "role_label": "Driller",
+      "home_bench_code": "B-01",
+      "id": 9,
+      "home_bench_id": 1
+    },
+    {
+      "name": "Imran K.",
+      "kind": "person",
+      "role_label": "Loader Operator",
+      "home_bench_code": "B-06",
+      "id": 10,
+      "home_bench_id": 6
+    },
+    {
+      "name": "Ramesh D.",
+      "kind": "person",
+      "role_label": "Maintenance",
+      "home_bench_code": "B-02",
+      "id": 11,
+      "home_bench_id": 2
+    },
+    {
+      "name": "S. Menon",
+      "kind": "person",
+      "role_label": "Safety Officer",
+      "home_bench_code": "B-04",
+      "id": 12,
+      "home_bench_id": 4
+    },
+    {
+      "name": "Excavator EX-12",
+      "kind": "vehicle",
+      "role_label": "Excavator",
+      "home_bench_code": "B-04",
+      "id": 13,
+      "home_bench_id": 4
+    },
+    {
+      "name": "Haul Truck HT-07",
+      "kind": "vehicle",
+      "role_label": "Haul Truck",
+      "home_bench_code": "B-04",
+      "id": 14,
+      "home_bench_id": 4
+    },
+    {
+      "name": "Drill Rig DR-03",
+      "kind": "vehicle",
+      "role_label": "Drill Rig",
+      "home_bench_code": "B-03",
+      "id": 15,
+      "home_bench_id": 3
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# Node / Expo
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/*.tsbuildinfo
+mobile/npm-debug.*
+mobile/*.jks
+mobile/*.p8
+mobile/*.p12
+mobile/*.key
+mobile/*.mobileprovision
+
+# Python / FastAPI
+backend/.venv/
+backend/**/__pycache__/
+backend/*.egg-info/
+backend/.pytest_cache/
+
+# Env files with real secrets -- .env.example is committed, .env is not
+mobile/.env
+backend/.env
+
+# Claude Code session-local config (repo root only -- mobile/.claude/ ships
+# with the Expo template and is intentionally kept)
+/.claude/
+
+# OS
+.DS_Store
